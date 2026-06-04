@@ -1,0 +1,23 @@
+/* reseting defaults */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* body style */
+body {
+  min-height: 100vh;
+  margin: 0;
+
+  font-family: 'Poppins', sans-serif;
+  color: #e7ae37;
+
+  background-image: url(./assets/images/Background-1.jpg); /* Gallery background to set the mood */
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+}
