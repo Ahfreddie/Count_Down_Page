@@ -69,8 +69,8 @@ span {
   color: #ea362a;
 }
 
-/* counter countainer */
-.count-cont {
+/* timer countainer */
+.timer-cont {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
@@ -82,13 +82,13 @@ span {
   left: 50%;
   transform: scale(-50%, 50%); */
 
-  margin: 0 auto;
+  /* margin: 0 auto; */
   /* padding: 2rem; */
   /* border: 1px solid black; */
 }
 
-/* counter items */
-.count-item {
+/* timer items */
+.timer-item {
   position: relative;
   width: 200px;
   height: 160px;
@@ -110,7 +110,7 @@ span {
   
 }
 
-.count-item::before {
+.timer-item::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -125,7 +125,7 @@ span {
     inset 0 0 3px 1px rgba(255, 255, 255, 0.2);
 }
 
-.count-item::after {
+.timer-item::after {
   content: "";
   position: absolute;
   z-index: -1;
@@ -146,7 +146,7 @@ span {
   color: #fdf9fb;
 }
 
-.count-item p {
+.timer-item p {
   color: #fdf9fb;
   text-shadow: 2px 1px 5px rgba(0, 0, 0, 0.05);
   font-size: 1rem;
